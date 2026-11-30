@@ -85,7 +85,7 @@ GameObject:
   m_Component:
   - component: {fileID: 3337867241713592963}
   - component: {fileID: 6135946861295677913}
-  - component: {fileID: 2628752075872174471}
+  - component: {fileID: 3545289607013851116}
   m_Layer: 5
   m_Name: Title
   m_TagString: Untagged
@@ -120,7 +120,7 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1036197703191352777}
   m_CullTransparentMesh: 1
---- !u!114 &2628752075872174471
+--- !u!114 &3545289607013851116
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -244,7 +244,7 @@ RectTransform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 2779933681280271032}
+  - {fileID: 3257436644625252991}
   m_Father: {fileID: 5707089887743595380}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
@@ -347,7 +347,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: CatCode.Modals.Demo::CatCode.Modals.MessageWindows.MessageWindowButtonView
   _button: {fileID: 6922685115709568164}
-  _label: {fileID: 7185373165009064734}
+  _label: {fileID: 322142477746448746}
   _background: {fileID: 5331274813240841103}
   _defaultColor: {r: 0.24, g: 0.29, b: 0.38, a: 1}
   _primaryColor: {r: 0.23, g: 0.51, b: 0.96, a: 1}
@@ -425,7 +425,7 @@ GameObject:
   m_Component:
   - component: {fileID: 7211833763678321922}
   - component: {fileID: 7602439638094405704}
-  - component: {fileID: 7123972180210992857}
+  - component: {fileID: 6720517469855643962}
   m_Layer: 5
   m_Name: Label
   m_TagString: Untagged
@@ -460,7 +460,7 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4443202368131948180}
   m_CullTransparentMesh: 1
---- !u!114 &7123972180210992857
+--- !u!114 &6720517469855643962
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -683,7 +683,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1876660295678618757}
   - component: {fileID: 9191069344437586337}
-  - component: {fileID: 7681878414816040410}
+  - component: {fileID: 1955954873749426351}
   m_Layer: 5
   m_Name: Message
   m_TagString: Untagged
@@ -718,7 +718,7 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4964498387356031613}
   m_CullTransparentMesh: 1
---- !u!114 &7681878414816040410
+--- !u!114 &1955954873749426351
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -810,7 +810,7 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
---- !u!1 &7009394018208490427
+--- !u!1 &5415254350890548691
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -818,9 +818,9 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 2779933681280271032}
-  - component: {fileID: 52607121267655474}
-  - component: {fileID: 7185373165009064734}
+  - component: {fileID: 3257436644625252991}
+  - component: {fileID: 6676727756508555366}
+  - component: {fileID: 322142477746448746}
   m_Layer: 5
   m_Name: Label
   m_TagString: Untagged
@@ -828,13 +828,13 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!224 &2779933681280271032
+--- !u!224 &3257436644625252991
 RectTransform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7009394018208490427}
+  m_GameObject: {fileID: 5415254350890548691}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
@@ -847,21 +847,21 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: -24, y: -8}
   m_Pivot: {x: 0.5, y: 0.5}
---- !u!222 &52607121267655474
+--- !u!222 &6676727756508555366
 CanvasRenderer:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7009394018208490427}
+  m_GameObject: {fileID: 5415254350890548691}
   m_CullTransparentMesh: 1
---- !u!114 &7185373165009064734
+--- !u!114 &322142477746448746
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7009394018208490427}
+  m_GameObject: {fileID: 5415254350890548691}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
@@ -1214,8 +1214,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ac5ac52876eef4da9d0f26dc1761989d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: CatCode.Modals.Demo::CatCode.Modals.MessageWindows.MessageWindowView
-  _title: {fileID: 2628752075872174471}
-  _message: {fileID: 7681878414816040410}
+  _title: {fileID: 3545289607013851116}
+  _message: {fileID: 1955954873749426351}
   _closeButton: {fileID: 8156984339206765426}
   _buttonsRoot: {fileID: 5707089887743595380}
   _buttonTemplate: {fileID: 417778565590532417}
