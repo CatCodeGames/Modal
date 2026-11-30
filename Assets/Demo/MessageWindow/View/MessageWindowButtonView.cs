@@ -1,6 +1,7 @@
 #nullable enable
 
 using System;
+using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -9,7 +10,7 @@ namespace CatCode.Modals.MessageWindows
     public sealed class MessageWindowButtonView : MonoBehaviour
     {
         [SerializeField] private Button _button = null!;
-        [SerializeField] private Text _label = null!;
+        [SerializeField] private TMP_Text _label = null!;
         [SerializeField] private Image _background = null!;
         [SerializeField] private Color _defaultColor = new(0.24f, 0.29f, 0.38f, 1f);
         [SerializeField] private Color _primaryColor = new(0.23f, 0.51f, 0.96f, 1f);

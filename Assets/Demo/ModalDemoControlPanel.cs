@@ -5,6 +5,7 @@ using System.Collections.Generic;
 using CatCode.EventPrimitives;
 using CatCode.Modals.BusyWindows;
 using CatCode.Modals.MessageWindows;
+using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -21,8 +22,8 @@ namespace CatCode.Modals.Demo
         [SerializeField] private Button _lockedModalButton = null!;
         [SerializeField] private Button _closeAllButton = null!;
         [SerializeField] private Button _forceCloseAllButton = null!;
-        [SerializeField] private Text _statusText = null!;
-        [SerializeField] private Text _logText = null!;
+        [SerializeField] private TMP_Text _statusText = null!;
+        [SerializeField] private TMP_Text _logText = null!;
 
         private readonly Queue<string> _logLines = new();
 

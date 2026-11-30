@@ -2,6 +2,7 @@
 
 using System;
 using CatCode.EventPrimitives;
+using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -10,9 +11,9 @@ namespace CatCode.Modals.Demo
     public sealed class DemoSceneSandbox : MonoBehaviour
     {
         [SerializeField] private GraphicRaycaster _raycaster = null!;
-        [SerializeField] private Text _raycasterBadge = null!;
+        [SerializeField] private TMP_Text _raycasterBadge = null!;
         [SerializeField] private Button _clickButton = null!;
-        [SerializeField] private Text _clickLabel = null!;
+        [SerializeField] private TMP_Text _clickLabel = null!;
 
         private IDisposable? _activeSubscription;
         private Action<string>? _onLog;

@@ -53,7 +53,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 5d3ed3ba99aef5748b5531a8b99ef38f, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Modals::CatCode.Modals.ModalStageView
+  m_EditorClassIdentifier: CatCode.Modals::CatCode.Modals.ModalStageView
   _layout:
     _viewport: {fileID: 1893803043834982685}
     _passiveRoot: {fileID: 6792989879223396404}
@@ -72,7 +72,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: a52ea8896d8b3af4fb6fbb01d4ebeba1, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Modals::CatCode.Modals.StageDimCrossfade
+  m_EditorClassIdentifier: CatCode.Modals::CatCode.Modals.StageDimCrossfade
   _policy:
     Show:
       OnInterrupt: 0
@@ -181,7 +181,7 @@ MonoBehaviour:
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 7b4e2f91c8a3465db0e1a7c4d9f26381, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Modals::CatCode.Modals.CanvasGroupFadeShowHide
+  m_EditorClassIdentifier: CatCode.Modals::CatCode.Modals.CanvasGroupFadeShowHide
   _policy:
     Show:
       OnInterrupt: 0

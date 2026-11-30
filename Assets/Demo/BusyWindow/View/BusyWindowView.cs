@@ -2,6 +2,7 @@
 
 using System.Globalization;
 using CatCode.EventPrimitives;
+using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -9,13 +10,13 @@ namespace CatCode.Modals.BusyWindows
 {
     public sealed class BusyWindowView : MonoBehaviour, IBusyWindowView
     {
-        [SerializeField] private Text _title = null!;
-        [SerializeField] private Text _statusBadge = null!;
+        [SerializeField] private TMP_Text _title = null!;
+        [SerializeField] private TMP_Text _statusBadge = null!;
         [SerializeField] private Image _statusBadgeBackground = null!;
         [SerializeField] private RectTransform _progressFill = null!;
-        [SerializeField] private Text _message = null!;
+        [SerializeField] private TMP_Text _message = null!;
         [SerializeField] private Button _startButton = null!;
-        [SerializeField] private Text _startButtonLabel = null!;
+        [SerializeField] private TMP_Text _startButtonLabel = null!;
         [SerializeField] private Button _closeButton = null!;
         [SerializeField] private Button _headerCloseButton = null!;
         [SerializeField] private Color _readyBadgeColor = new(0.16f, 0.34f, 0.42f, 1f);

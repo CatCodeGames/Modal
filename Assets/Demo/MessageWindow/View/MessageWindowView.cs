@@ -2,6 +2,7 @@
 
 using System.Collections.Generic;
 using CatCode.EventPrimitives;
+using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -9,8 +10,8 @@ namespace CatCode.Modals.MessageWindows
 {
     public sealed class MessageWindowView : MonoBehaviour, IMessageWindowView
     {
-        [SerializeField] private Text _title = null!;
-        [SerializeField] private Text _message = null!;
+        [SerializeField] private TMP_Text _title = null!;
+        [SerializeField] private TMP_Text _message = null!;
         [SerializeField] private Button _closeButton = null!;
         [SerializeField] private Transform _buttonsRoot = null!;
         [SerializeField] private MessageWindowButtonView _buttonTemplate = null!;
