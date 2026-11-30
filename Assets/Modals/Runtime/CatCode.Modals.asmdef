@@ -1,0 +1,22 @@
+{
+    "name": "CatCode.Modals",
+    "rootNamespace": "CatCode.Modals",
+    "references": [
+        "CatCode.StatefulEffects",
+        "CatCode.StatefulEffects.UniTask",
+        "CatCode.EventPrimitives",
+        "CatCode.EventPrimitives.UniTask",
+        "LitMotion",
+        "UniTask",
+        "UnityEngine.UI"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

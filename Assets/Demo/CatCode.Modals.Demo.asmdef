@@ -1,0 +1,15 @@
+{
+  "name": "CatCode.Modals.Demo",
+  "rootNamespace": "CatCode.Modals.Demo",
+  "references": [
+    "CatCode.Modals",
+    "CatCode.Modals.Addressables",
+    "CatCode.EventPrimitives",
+    "CatCode.StatefulEffects",
+    "LitMotion",
+    "UniTask",
+    "Unity.Addressables",
+    "Unity.InputSystem",
+    "UnityEngine.UI"
+  ]
+}
